@@ -129,7 +129,7 @@ const BentoGrid: React.FC = () => {
             return (
               <div 
                 key={project.id}
-                ref={(el) => (cardsRef.current[idx] = el)}
+                ref={(el) => {cardsRef.current[idx] = el}}
                 className={`group relative flex flex-col overflow-hidden rounded-[2rem] border border-slate-800 bg-slate-900/40 backdrop-blur-sm transition-all duration-500 hover:border-cyan-500/50 hover:shadow-[10px_10px_30px_0px_rgba(0,0,0,0.5)] ${gridClasses}`}
               >
                 {/* Parallax Icon/Background Element */}
@@ -212,7 +212,7 @@ const BentoGrid: React.FC = () => {
           
           {/* Enhanced CTA Card with Parallax */}
           <div 
-            ref={(el) => (cardsRef.current[PROJECTS.length] = el)}
+            ref={(el) => {cardsRef.current[PROJECTS.length] = el}}
             className="md:col-span-1 md:row-span-1 group relative overflow-hidden rounded-[2rem] border-2 border-dashed border-slate-800 hover:border-cyan-500/50 transition-all duration-500 flex flex-col items-center justify-center text-center p-8 bg-slate-900/10 hover:bg-slate-900/40"
           >
             <div className="parallax-icon relative mb-6">
